@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Dashboard</h2>
+<p>Today: {{ today }}</p>
+<div class="cards">
+    <div class="card"><h3>{{ stats.total }}</h3><p>Total students</p></div>
+    <div class="card good"><h3>{{ stats.present }}</h3><p>Present today</p></div>
+    <div class="card bad"><h3>{{ stats.absent }}</h3><p>Absent today</p></div>
+</div>
+<a class="btn" href="{{ url_for('mark') }}">Mark today's attendance</a>
+{% endblock %}
